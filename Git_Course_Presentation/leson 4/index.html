@@ -167,13 +167,14 @@
             font-size: 1.15rem;
             line-height: 1.7;
             color: #d1d5db;
-            display: flex;
-            align-items: flex-start;
-            gap: 1rem;
+            position: relative;
+            padding-right: 2.2rem;
         }
 
         .slide-content-list li i {
-            margin-top: 0.3rem;
+            position: absolute;
+            right: 0;
+            top: 0.3rem;
             color: var(--accent-cyan);
             font-size: 1rem;
         }
@@ -495,8 +496,8 @@
 
                 <!-- Slide 10 -->
                 <div class="slide">
-                    <span class="slide-num"><i class="fa-solid fa-clipboard-list"></i> الدرس الرابع • مقارنة وتمرين</span>
-                    <h2 class="slide-title">المقارنة وتمرين الدرس الرابع</h2>
+                    <span class="slide-num"><i class="fa-solid fa-clipboard-list"></i> الدرس الرابع • مقارنة</span>
+                    <h2 class="slide-title">مقارنة سريعة بين استضافة GitHub و Hostinger</h2>
                     <table class="comparison-table">
                         <thead>
                             <tr>
@@ -519,17 +520,31 @@
                             <tr>
                                 <td><strong>قواعد البيانات</strong></td>
                                 <td>لا يدعم</td>
-                                <td>يدعم MySQL بشكل كامل ومباشر</td>
+                                <td>يدعم MySQL بشكل كامل</td>
                             </tr>
                             <tr>
                                 <td><strong>المزامنة مع Git</strong></td>
-                                <td>تلقائية ومدمجة فوراً</td>
+                                <td>تلقائية ومدمجة</td>
                                 <td>مدعومة عبر Webhooks</td>
                             </tr>
                         </tbody>
                     </table>
-                    <div class="info-alert" style="margin-top: 1rem;">
-                        <i class="fa-solid fa-terminal"></i> <strong>تمرين الدرس الرابع:</strong> قم بتفعيل GitHub Pages لمستودعك الشخصي وتأكد من عمل الرابط بشكل صحيح ومشاركته.
+                </div>
+
+                <!-- Slide 11 -->
+                <div class="slide">
+                    <span class="slide-num"><i class="fa-solid fa-circle-play"></i> الدرس الرابع • تمرين عملي</span>
+                    <h2 class="slide-title">تمرين الدرس الرابع: استضافة موقعك الأول</h2>
+                    <ul class="slide-content-list">
+                        <li>رفع وتفعيل موقع ويب حقيقي على خوادم الاستضافة:</li>
+                    </ul>
+                    <div class="code-box">
+                        <button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> copy</button>
+                        <pre># 1. تأكد من وجود ملف index.html في جذر مستودعك المحلي على جهازك.
+# 2. قم بعمل Commit و Push للمستودع على GitHub للتأكد من تحديث النسخة السحابية.
+# 3. اذهب إلى إعدادات المستودع (Settings) -> ثم اختر قسم Pages.
+# 4. قم باختيار الفرع main والمجلد /root، واضغط على زر Save لتفعيل الموقع.
+# 5. انتظر دقيقة ثم قم بزيارة الرابط الممنوح لك وتأكد من أن الموقع يعمل بكفاءة على الإنترنت!</pre>
                     </div>
                 </div>
 

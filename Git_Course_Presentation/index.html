@@ -222,13 +222,14 @@
             font-size: 1.15rem;
             line-height: 1.7;
             color: #d1d5db;
-            display: flex;
-            align-items: flex-start;
-            gap: 1rem;
+            position: relative;
+            padding-right: 2.2rem;
         }
 
         .slide-content-list li i {
-            margin-top: 0.3rem;
+            position: absolute;
+            right: 0;
+            top: 0.3rem;
             color: var(--accent-cyan);
             font-size: 1rem;
         }
@@ -474,6 +475,49 @@
             color: var(--accent-cyan);
             font-weight: 700;
         }
+
+        /* Comparative Table */
+        .comparison-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 1rem;
+            font-size: 1rem;
+            background: rgba(255, 255, 255, 0.02);
+            border: 1px solid var(--border-glass);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .comparison-table th, .comparison-table td {
+            padding: 12px 16px;
+            text-align: right;
+            border-bottom: 1px solid var(--border-glass);
+        }
+
+        .comparison-table th {
+            background: rgba(6, 182, 212, 0.1);
+            color: #ffffff;
+            font-weight: 700;
+        }
+
+        .comparison-table tr:last-child td {
+            border-bottom: none;
+        }
+
+        .comparison-table td strong {
+            color: var(--accent-cyan);
+        }
+
+        /* Custom alert styles inside slides */
+        .info-alert {
+            background: rgba(6, 182, 212, 0.08);
+            border-right: 4px solid var(--accent-cyan);
+            padding: 1rem;
+            border-radius: 0 8px 8px 0;
+            margin-top: 1rem;
+            font-size: 1.05rem;
+            color: #e5e7eb;
+        }
     </style>
 </head>
 <body>
@@ -489,7 +533,7 @@
                 <option value="0">اليوم الأول: الأساسيات والمدخل (الشرائح 1-14)</option>
                 <option value="14">اليوم الثاني: الربط والمزامنة السحابية (الشرائح 15-24)</option>
                 <option value="24">اليوم الثالث: الفروع والعمل الجماعي (الشرائح 25-36)</option>
-                <option value="36">اليوم الرابع: رفع واستضافة المشاريع (الشرائح 37-46)</option>
+                <option value="36">اليوم الرابع: رفع واستضافة المشاريع (الشرائح 37-47)</option>
             </select>
             <button class="toggle-btn" id="toggleNotes">
                 <i class="fa-solid fa-chalkboard-user"></i>
@@ -1163,7 +1207,44 @@ git commit -m "Resolved Merge Conflict in dashboard"</pre>
                 </div>
 
                 <!-- Slide 46 -->
-                <div class="slide" data-notes-index="45" data-exercise-index="8">
+                <div class="slide" data-notes-index="45" data-exercise-index="7">
+                    <span class="slide-num"><i class="fa-solid fa-clipboard-list"></i> اليوم الرابع • مقارنة</span>
+                    <h2 class="slide-title">مقارنة سريعة بين استضافة GitHub و Hostinger</h2>
+                    <table class="comparison-table">
+                        <thead>
+                            <tr>
+                                <th>الميزة</th>
+                                <th>GitHub Pages</th>
+                                <th>Hostinger</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>التكلفة</strong></td>
+                                <td>مجانية تماماً (Free)</td>
+                                <td>مدفوعة باشتراك شهري/سنوي</td>
+                            </tr>
+                            <tr>
+                                <td><strong>نوع المواقع</strong></td>
+                                <td>ثابتة فقط (Static)</td>
+                                <td>ثابتة وديناميكية (Dynamic)</td>
+                            </tr>
+                            <tr>
+                                <td><strong>قواعد البيانات</strong></td>
+                                <td>لا يدعم</td>
+                                <td>يدعم MySQL بشكل كامل</td>
+                            </tr>
+                            <tr>
+                                <td><strong>المزامنة مع Git</strong></td>
+                                <td>تلقائية ومدمجة</td>
+                                <td>مدعومة عبر Webhooks</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Slide 47 -->
+                <div class="slide" data-notes-index="46" data-exercise-index="8">
                     <span class="slide-num"><i class="fa-solid fa-circle-play"></i> اليوم الرابع • تمرين عملي</span>
                     <h2 class="slide-title">تمرين اليوم الرابع: استضافة موقعك الأول</h2>
                     <ul class="slide-content-list">
@@ -1354,7 +1435,9 @@ git commit -m "Resolved Merge Conflict in dashboard"</pre>
             // Slide 45
             `بدلاً من رفع الملفات يدوياً في كل مرة تعدل فيها الكود، تتيح لك Hostinger ربط الاستضافة بمستودع GitHub مباشرة. تدخل إلى قسم Git في لوحة hPanel، وتضع رابط مستودعك، وتقوم بجلبه. والأجمل من ذلك هو إمكانية إعداد Webhook؛ وهو عبارة عن رابط تنسخه وتضعه في إعدادات GitHub، وظيفته إخبار Hostinger بوجود تحديث جديد بمجرد قيامك بعمل git push، ليقوم خادم Hostinger بجلب الكود الجديد وتحديث الموقع تلقائياً على الإنترنت بدون أي تدخل يدوي منك!`,
             // Slide 46
-            `لتلخيص ما تعلمناه اليوم: إذا كان لديك مشروع ثابت مثل معرض أعمالك الشخصي أو موقع تعريفي بسيط، فخيارك الأمثل والمجاني هو GitHub Pages. أما إذا كان لديك مشروع تجاري، أو متجر إلكتروني، أو تطبيق يحتاج لقاعدة بيانات وخادم نشط، فستلجأ لاستضافة مدفوعة مثل Hostinger. تمريننا اليوم هو تفعيل GitHub Pages على المستودع الذي أنشأناه بالأمس ورفع موقعنا التجريبي عليه والتأكد من عمل الرابط ومشاركته مع زملائنا في الدورة. بالتوفيق لكم جميعاً في رحلتكم البرمجية!`
+            `لتلخيص ما تعلمناه اليوم: إذا كان لديك مشروع ثابت مثل معرض أعمالك الشخصي أو موقع تعريفي بسيط، فخيارك الأمثل والمجاني هو GitHub Pages. أما إذا كان لديك مشروع تجاري، أو متجر إلكتروني، أو تطبيق يحتاج لقاعدة بيانات وخادم نشط، فستلجأ لاستضافة مدفوعة مثل Hostinger. ونرى هنا في هذا الجدول مقارنة سريعة ومختصرة بين كلا الخدمتين من ناحية التكلفة ونوع المواقع التي يمكن رفعها ودعم قواعد البيانات والمزامنة مع Git.`,
+            // Slide 47
+            `تمرين اليوم الرابع والأخير هو تفعيل GitHub Pages على المستودع الذي أنشأناه بالأمس ورفع موقعنا التجريبي عليه والتأكد من عمل الرابط ومشاركته مع زملائنا في الدورة. سنمر بالخطوات العملية: التأكد من وجود ملف index.html في جذر مستودعك، عمل commit و push، ثم تفعيل الخدمة من Settings -> Pages والانتظار حتى اكتمال البناء وزيارة الرابط ومشاركته. بالتوفيق لكم جميعاً في رحلتكم البرمجية الرائعة!`
         ];
 
         const exercises = [
