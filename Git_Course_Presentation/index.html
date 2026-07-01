@@ -489,6 +489,7 @@
                 <option value="0">اليوم الأول: الأساسيات والمدخل (الشرائح 1-14)</option>
                 <option value="14">اليوم الثاني: الربط والمزامنة السحابية (الشرائح 15-24)</option>
                 <option value="24">اليوم الثالث: الفروع والعمل الجماعي (الشرائح 25-36)</option>
+                <option value="36">اليوم الرابع: رفع واستضافة المشاريع (الشرائح 37-46)</option>
             </select>
             <button class="toggle-btn" id="toggleNotes">
                 <i class="fa-solid fa-chalkboard-user"></i>
@@ -1049,6 +1050,135 @@ git commit -m "Resolved Merge Conflict in dashboard"</pre>
                     </div>
                 </div>
 
+                <!-- ==================== DAY 4 SLIDES (37-46) ==================== -->
+                <!-- Slide 37 -->
+                <div class="slide" data-notes-index="36" data-exercise-index="7">
+                    <span class="slide-num"><i class="fa-solid fa-cloud-arrow-up"></i> اليوم الرابع • مقدمة</span>
+                    <h2 class="slide-title">الدرس الرابع: رفع واستضافة المشاريع البرمجية</h2>
+                    <ul class="slide-content-list">
+                        <li><i class="fa-solid fa-globe"></i> <strong>الخروج للإنترنت:</strong> نقل مشاريعك البرمجية من جهازك المحلي لتصبح متاحة للعالم.</li>
+                        <li><i class="fa-solid fa-rocket"></i> <strong>بناء معرض أعمالك:</strong> نشر مشاريعك كصفحات ويب حية يعاينها أصحاب العمل فوراً.</li>
+                        <li><i class="fa-solid fa-gift"></i> <strong>الاستضافة المجانية:</strong> الاستفادة من خدمة GitHub Pages للمواقع الثابتة.</li>
+                        <li><i class="fa-solid fa-server"></i> <strong>الاستضافة الاحترافية:</strong> استضافة المواقع الديناميكية وقواعد البيانات عبر Hostinger.</li>
+                    </ul>
+                </div>
+
+                <!-- Slide 38 -->
+                <div class="slide" data-notes-index="37" data-exercise-index="7">
+                    <span class="slide-num"><i class="fa-solid fa-circle-question"></i> اليوم الرابع • مفاهيم</span>
+                    <h2 class="slide-title">ما هي استضافة المواقع؟ (Web Hosting)</h2>
+                    <ul class="slide-content-list">
+                        <li><i class="fa-solid fa-server"></i> <strong>مفهوم الاستضافة:</strong> وضع ملفات موقعك على خادم (Server) متصل بالإنترنت طوال الوقت لكي يصل إليه الزوار.</li>
+                        <li><i class="fa-solid fa-code"></i> <strong>المواقع الثابتة (Static Sites):</strong> تتكون من ملفات HTML/CSS/JS فقط وتُعرض للكل بنفس الطريقة دون الحاجة لقاعدة بيانات.</li>
+                        <li><i class="fa-solid fa-database"></i> <strong>المواقع الديناميكية (Dynamic Sites):</strong> مواقع تتغير بياناتها لكل مستخدم وتتطلب خادم تشغيل (مثل PHP/Node.js) وقاعدة بيانات.</li>
+                    </ul>
+                </div>
+
+                <!-- Slide 39 -->
+                <div class="slide" data-notes-index="38" data-exercise-index="7">
+                    <span class="slide-num"><i class="fa-solid fa-bolt"></i> اليوم الرابع • GitHub Pages</span>
+                    <h2 class="slide-title">البوابة المجانية: GitHub Pages</h2>
+                    <ul class="slide-content-list">
+                        <li><i class="fa-solid fa-tags"></i> <strong>استضافة مدمجة:</strong> خدمة تقدمها GitHub مجاناً لاستضافة المواقع الثابتة مباشرة من مستودعك.</li>
+                        <li><i class="fa-solid fa-check-double"></i> <strong>الدعم الفني:</strong> تدعم ملفات الويب القياسية (أو مشاريع Flutter Web و React/Vue بعد بنائها وتصديرها).</li>
+                        <li><i class="fa-solid fa-lock"></i> <strong>شهادة الأمان SSL:</strong> توفر اتصالاً آمناً (HTTPS) بموقعك تلقائياً وبدون أي رسوم إضافية.</li>
+                        <li><i class="fa-solid fa-link"></i> <strong>الرابط الافتراضي:</strong> يظهر موقعك على الرابط التالي:
+                            <br><code style="color: var(--accent-cyan); font-size: 1.05rem; padding-right: 1.5rem;">https://username.github.io/repo-name/</code>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Slide 40 -->
+                <div class="slide" data-notes-index="39" data-exercise-index="7">
+                    <span class="slide-num"><i class="fa-solid fa-list-numeric"></i> اليوم الرابع • خطوات عمل</span>
+                    <h2 class="slide-title">خطوات رفع الموقع على GitHub Pages</h2>
+                    <ul class="slide-content-list">
+                        <li><i class="fa-solid fa-1"></i> تأكد من وجود ملف <strong>index.html</strong> في المجلد الرئيسي لمستودعك على GitHub.</li>
+                        <li><i class="fa-solid fa-2"></i> توجه إلى صفحة المستودع على GitHub، ثم اضغط على زر الإعدادات <strong>Settings</strong>.</li>
+                        <li><i class="fa-solid fa-3"></i> من القائمة الجانبية اليسرى، اختر قسم <strong>Pages</strong>.</li>
+                        <li><i class="fa-solid fa-4"></i> تحت قسم Build and deployment، حدد الفرع المستهدف (غالباً <strong>main</strong> أو master).</li>
+                        <li><i class="fa-solid fa-5"></i> اختر المجلد الرئيسي <strong>/ (root)</strong> ثم اضغط على زر الحفظ <strong>Save</strong>.</li>
+                    </ul>
+                </div>
+
+                <!-- Slide 41 -->
+                <div class="slide" data-notes-index="40" data-exercise-index="7">
+                    <span class="slide-num"><i class="fa-solid fa-circle-notch"></i> اليوم الرابع • المزامنة</span>
+                    <h2 class="slide-title">متابعة النشر والتحديث التلقائي</h2>
+                    <ul class="slide-content-list">
+                        <li><i class="fa-solid fa-square-poll-horizontal"></i> <strong>مراقبة البناء (GitHub Actions):</strong> يمكنك التوجه لتبويب Actions لمشاهدة بناء ونشر موقعك مباشرة.</li>
+                        <li><i class="fa-solid fa-globe"></i> <strong>العنوان النشط:</strong> بمجرد اكتمال البناء، ستجد رابط موقعك الحي معروضاً في أعلى صفحة Pages.</li>
+                        <li><i class="fa-solid fa-sync"></i> <strong>التحديث التلقائي المستمر:</strong> بمجرد دفع أي تعديل جديد عبر <code>git push</code> سيقوم GitHub بتحديث موقعك على الإنترنت تلقائياً خلال ثوانٍ.</li>
+                    </ul>
+                </div>
+
+                <!-- Slide 42 -->
+                <div class="slide" data-notes-index="41" data-exercise-index="7">
+                    <span class="slide-num"><i class="fa-solid fa-globe"></i> اليوم الرابع • نطاق مخصص</span>
+                    <h2 class="slide-title">ربط نطاق مخصص (Custom Domain)</h2>
+                    <ul class="slide-content-list">
+                        <li><i class="fa-solid fa-signature"></i> <strong>إضفاء الطابع الاحترافي:</strong> ربط اسم نطاق خاص بك (مثل <code>www.myname.com</code>) بدلاً من نطاق GitHub.</li>
+                        <li><i class="fa-solid fa-sliders"></i> <strong>الإعداد في GitHub:</strong> اكتب نطاقك الخاص في حقل Custom domain داخل إعدادات Pages ثم اضغط Save.</li>
+                        <li><i class="fa-solid fa-network-wired"></i> <strong>ربط الـ DNS:</strong> في لوحة تحكم نطاقك (مثل GoDaddy أو Namecheap):
+                            <br>• أضف سجل من نوع <strong>CNAME</strong> يوجه النطاق الفرعي <code>www</code> إلى <code>username.github.io</code>.
+                            <br>• أو أضف سجلات من نوع <strong>A</strong> تشير إلى عناوين IP الأربعة الخاصة بـ GitHub.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Slide 43 -->
+                <div class="slide" data-notes-index="42" data-exercise-index="7">
+                    <span class="slide-num"><i class="fa-solid fa-server"></i> اليوم الرابع • Hostinger</span>
+                    <h2 class="slide-title">الاستضافة الاحترافية: Hostinger</h2>
+                    <ul class="slide-content-list">
+                        <li><i class="fa-solid fa-crown"></i> <strong>دعم كامل للمواقع الديناميكية:</strong> تتيح لك تشغيل قواعد بيانات MySQL ولغات برمجة السيرفر (PHP, Node.js, Python, Laravel).</li>
+                        <li><i class="fa-solid fa-sliders"></i> <strong>لوحة تحكم hPanel:</strong> لوحة تحكم سهلة الاستخدام لإدارة الملفات، قواعد البيانات، حسابات البريد، والنطاقات.</li>
+                        <li><i class="fa-solid fa-shield"></i> <strong>حماية وأداء أعلى:</strong> حماية متقدمة ضد الهجمات، ودعم فني متكامل على مدار الساعة.</li>
+                        <li><i class="fa-solid fa-upload"></i> <strong>مرونة النشر:</strong> يمكنك رفع كود موقعك يدوياً عبر مدير الملفات، أو ربطه بمستودع Git الخاص بك.</li>
+                    </ul>
+                </div>
+
+                <!-- Slide 44 -->
+                <div class="slide" data-notes-index="43" data-exercise-index="7">
+                    <span class="slide-num"><i class="fa-solid fa-file-zipper"></i> اليوم الرابع • رفع يدوي</span>
+                    <h2 class="slide-title">الرفع إلى Hostinger عبر مدير الملفات</h2>
+                    <ul class="slide-content-list">
+                        <li><i class="fa-solid fa-hammer"></i> <strong>الخطوة 1: بناء المشروع:</strong> قم بإنشاء النسخة النهائية من موقعك محلياً (مثل <code>npm run build</code> لمشاريع React).</li>
+                        <li><i class="fa-solid fa-file-archive"></i> <strong>الخطوة 2: الضغط:</strong> قم بضغط ملفات المشروع في ملف واحد بصيغة <strong>ZIP</strong> لتسريع عملية الرفع.</li>
+                        <li><i class="fa-solid fa-folder-open"></i> <strong>الخطوة 3: فتح المجلد:</strong> ادخل للوحة hPanel -> اختر <strong>File Manager</strong> -> افتح المجلد <strong>public_html</strong>.</li>
+                        <li><i class="fa-solid fa-arrow-up-from-bracket"></i> <strong>الخطوة 4: الرفع والفك:</strong> ارفع ملف ZIP إلى داخل <code>public_html</code> ثم قم بفك الضغط (Extract) هناك.</li>
+                    </ul>
+                </div>
+
+                <!-- Slide 45 -->
+                <div class="slide" data-notes-index="44" data-exercise-index="7">
+                    <span class="slide-num"><i class="fa-solid fa-code-branch"></i> اليوم الرابع • الرفع التلقائي</span>
+                    <h2 class="slide-title">الرفع التلقائي والمستمر عبر Git في Hostinger</h2>
+                    <ul class="slide-content-list">
+                        <li><i class="fa-solid fa-link"></i> <strong>الخطوة 1: الربط:</strong> ادخل إلى hPanel -> اختر قسم <strong>Advanced</strong> -> ثم اضغط على <strong>Git</strong>.</li>
+                        <li><i class="fa-solid fa-paste"></i> <strong>الخطوة 2: الإعداد:</strong> أدخل رابط مستودع GitHub الخاص بك (HTTPS أو SSH) وحدد الفرع الرئيسي <code>main</code> ثم اضغط <strong>Create</strong>.</li>
+                        <li><i class="fa-solid fa-gears"></i> <strong>الخطوة 3: التحديث المستمر:</strong> انسخ رابط الـ <strong>Webhook URL</strong> المتاح لك في الاستضافة وضعه في إعدادات مستودع GitHub.</li>
+                        <li><i class="fa-solid fa-bolt"></i> <strong>النتيجة السحرية:</strong> بمجرد كتابة <code>git push</code> محلياً, سيتصل GitHub بالاستضافة ويحدث موقعك في ثوانٍ تلقائياً!</li>
+                    </ul>
+                </div>
+
+                <!-- Slide 46 -->
+                <div class="slide" data-notes-index="45" data-exercise-index="8">
+                    <span class="slide-num"><i class="fa-solid fa-circle-play"></i> اليوم الرابع • تمرين عملي</span>
+                    <h2 class="slide-title">تمرين اليوم الرابع: استضافة موقعك الأول</h2>
+                    <ul class="slide-content-list">
+                        <li>رفع وتفعيل موقع ويب حقيقي على خوادم الاستضافة:</li>
+                    </ul>
+                    <div class="code-box">
+                        <button class="copy-btn" onclick="copyCode(this)"><i class="fa-regular fa-copy"></i> copy</button>
+                        <pre># 1. تأكد من وجود ملف index.html في جذر مستودعك المحلي على جهازك.
+# 2. قم بعمل Commit و Push للمستودع على GitHub للتأكد من تحديث النسخة السحابية.
+# 3. اذهب إلى إعدادات المستودع (Settings) -> ثم اختر قسم Pages.
+# 4. قم باختيار الفرع main والمجلد /root، واضغط على زر Save لتفعيل الموقع.
+# 5. انتظر دقيقة ثم قم بزيارة الرابط الممنوح لك وتأكد من أن الموقع يعمل بكفاءة على الإنترنت!</pre>
+                    </div>
+                </div>
+
             </div>
         </div>
 
@@ -1204,7 +1334,27 @@ git commit -m "Resolved Merge Conflict in dashboard"</pre>
             // Slide 35
             `بهذا نكون قد وصلنا لختام دورتنا المكثفة. لقد تعلمنا في 3 أيام كيف نتحول من مطورين محليين يعملون في عزلة وفوضى ملفات، إلى مهندسي برمجيات محترفين يديرون مشاريعهم سحابياً ويتعاونون بكفاءة عالية داخل فرق عمل برمجية. تذكروا أن الممارسة المستمرة هي مفتاح التميز في أدوات التحكم في النسخ.`,
             // Slide 36
-            `تمرين اليوم الثالث هو ذروة العمل الجماعي. ستقومون بالعمل في مجموعات ثنائية. أحدكم سيقوم بإنشاء مستودع ويدعو الآخر كمساهم. ستقومون بإنشاء فروع مختلفة، وتعديل نفس الملف لإحداث تعارض دمج مقصود، ثم ستقومون بحل التعارض معاً، ورفع التعديل عبر Pull Request ومراجعته ودمجه على GitHub.`
+            `تمرين اليوم الثالث هو ذروة العمل الجماعي. ستقومون بالعمل في مجموعات ثنائية. أحدكم سيقوم بإنشاء مستودع ويدعو الآخر كمساهم. ستقومون بإنشاء فروع مختلفة، وتعديل نفس الملف لإحداث تعارض دمج مقصود، ثم ستقومون بحل التعارض معاً، ورفع التعديل عبر Pull Request ومراجعته ودمجه على GitHub.`,
+            // Slide 37
+            `أهلاً بكم في الدرس الرابع والأخير من دورتنا. حتى الآن، تعلمنا كيف ننشئ المستودعات ونستخدم Git محلياً لتتبع التعديلات خطوة بخطوة، ثم كيفية مزامنة عملنا سحابياً عبر منصة GitHub لمشاركته والتعاون مع الزملاء. لكن، يظل كود موقعك أو تطبيقك مجرد نصوص برمجية يراها المبرمجون فقط على موقع GitHub. اليوم، سنتعلم كيف نقوم بنشر هذا الكود وتفعيله ليعمل كموقع حقيقي على الإنترنت، بحيث يستطيع أي شخص في العالم زيارته وتجربته بمجرد النقر على رابط. سنتناول خيارين أساسيين: الأول هو GitHub Pages المجاني والبسيط للمواقع الثابتة، والثاني هو استضافة Hostinger الاحترافية والمدفوعة التي تدعم قواعد البيانات والمواقع الديناميكية.`,
+            // Slide 38
+            `قبل أن نبدأ برفع مشاريعنا، يجب أن نفهم أولاً ما هي الاستضافة. ببساطة، الاستضافة هي حجز مساحة على جهاز كمبيوتر ضخم يعمل باستمرار دون انقطاع ويسمى 'الخادم' أو 'الserver'. عندما يكتب أي شخص رابط موقعك، يقوم المتصفح بالاتصال بهذا الخادم وجلب ملفات الموقع لعرضها. وتنقسم المواقع إلى نوعين: مواقع ثابتة (Static) وهي التي تتكون من ملفات فرونت إند فقط ولا تحتاج لمعالجة خلفية، ومواقع ديناميكية (Dynamic) مثل فيسبوك أو المتاجر الإلكترونية التي تتغير محتوياتها بناءً على المستخدم وتحتاج لقاعدة بيانات وخادم نشط.`,
+            // Slide 39
+            `الخيار الأول والأنسب لرفع المشاريع التجريبية أو معارض الأعمال الشخصية (Portfolio) هو GitHub Pages. هذه الخدمة مجانية تماماً وبدون أي حدود استهلاك للمرور. الشرط الأساسي هنا هو أن يكون موقعك ثابتاً (Static). بمجرد تفعيل هذه الميزة، ستقوم GitHub بتحويل ملفات مشروعك إلى موقع ويب حي وتمنحك رابطاً آمناً يبدأ بـ HTTPS مجاناً لتشاركه مع أصحاب العمل أو أصدقائك وتضعه في سيرتك الذاتية.`,
+            // Slide 40
+            `تفعيل الموقع على GitHub Pages بسيط للغاية ولا يتطلب سوى ثوانٍ معدودة. أولاً، يجب أن تتأكد من أن ملف الصفحة الرئيسية لمشروعك يسمى index.html ويقع في المجلد الرئيسي (Root). بعد ذلك، تتوجه إلى إعدادات المستودع على GitHub، وتختار Pages من القائمة الجانبية، ثم تحدد الفرع الذي يحتوي على الكود المستقر (غالباً main)، وتضغط Save. سيقوم نظام GitHub تلقائياً ببناء الموقع ونشره في غضون دقيقة.`,
+            // Slide 41
+            `بعد الضغط على Save، يبدأ GitHub في الخلفية بتجميع ونشر موقعك. يمكنك مراقبة هذه العملية بالذهاب إلى تبويب Actions، حيث سترى دائرة خضراء تشير إلى نجاح النشر. من الميزات الرائعة هنا هي المزامنة التلقائية؛ ففي المستقبل، إذا قمت بتعديل سطر كود واحد في جهازك محلياً وعملت Commit و Push، سيقوم GitHub بتحديث موقعك الحي على الإنترنت تلقائياً خلال ثوانٍ.`,
+            // Slide 42
+            `إذا كنت تريد إضفاء طابع احترافي كامل على موقعك المستضاف في GitHub Pages، يمكنك شراء نطاق مخصص (Domain Name) من شركات مثل GoDaddy وربطه بـ GitHub. الخطوات بسيطة: تدخل النطاق في إعدادات GitHub Pages، ثم تذهب للوحة تحكم النطاق الذي اشتريته وتضيف سجلات الـ DNS (سواء CNAME أو A records) لتوجه الزوار إلى خوادم GitHub. هكذا سيفتح موقعك بنطاقك الخاص وبشكل احترافي تماماً.`,
+            // Slide 43
+            `وننتقل الآن إلى الاستضافة المدفوعة والاحترافية عبر شركة Hostinger. إذا كان موقعك يحتوي على نظام تسجيل دخول، أو قاعدة بيانات لحفظ معلومات المستخدمين، أو مبنياً بلغات مثل PHP أو Node.js، فلن تتمكن من استخدام GitHub Pages المجانية، وستحتاج لاستضافة مثل Hostinger. توفر Hostinger لوحة تحكم ممتازة تسمى hPanel، تتيح لك إدارة كل شيء من ملفات، وقواعد بيانات، ونسخ احتياطي، وتدعم الرفع اليدوي والرفع التلقائي عبر Git.`,
+            // Slide 44
+            `الطريقة التقليدية والأبسط للرفع إلى Hostinger هي استخدام 'مدير الملفات' أو File Manager المدمج في لوحة التحكم. أولاً، نقوم بجمع ملفات مشروعنا (إذا كان مشروع React أو Flutter Web نقوم بعمل Build له أولاً)، ثم نضغطها في ملف ZIP واحد. ندخل إلى File Manager في Hostinger، ونفتح مجلد public_html (وهو المجلد الرئيسي الذي يراه الزوار)، ونرفع الملف المضغوط هناك ونقوم بفك الضغط. سيصبح موقعك متاحاً للجميع فوراً.`,
+            // Slide 45
+            `بدلاً من رفع الملفات يدوياً في كل مرة تعدل فيها الكود، تتيح لك Hostinger ربط الاستضافة بمستودع GitHub مباشرة. تدخل إلى قسم Git في لوحة hPanel، وتضع رابط مستودعك، وتقوم بجلبه. والأجمل من ذلك هو إمكانية إعداد Webhook؛ وهو عبارة عن رابط تنسخه وتضعه في إعدادات GitHub، وظيفته إخبار Hostinger بوجود تحديث جديد بمجرد قيامك بعمل git push، ليقوم خادم Hostinger بجلب الكود الجديد وتحديث الموقع تلقائياً على الإنترنت بدون أي تدخل يدوي منك!`,
+            // Slide 46
+            `لتلخيص ما تعلمناه اليوم: إذا كان لديك مشروع ثابت مثل معرض أعمالك الشخصي أو موقع تعريفي بسيط، فخيارك الأمثل والمجاني هو GitHub Pages. أما إذا كان لديك مشروع تجاري، أو متجر إلكتروني، أو تطبيق يحتاج لقاعدة بيانات وخادم نشط، فستلجأ لاستضافة مدفوعة مثل Hostinger. تمريننا اليوم هو تفعيل GitHub Pages على المستودع الذي أنشأناه بالأمس ورفع موقعنا التجريبي عليه والتأكد من عمل الرابط ومشاركته مع زملائنا في الدورة. بالتوفيق لكم جميعاً في رحلتكم البرمجية!`
         ];
 
         const exercises = [
@@ -1280,6 +1430,26 @@ git commit -m "Resolved Merge Conflict in dashboard"</pre>
                     "يقوم مبرمج (ب) بعمل git pull ليحدث تعارض الدمج (Merge Conflict).",
                     "يقوم مبرمج (ب) بفتح الملف وحل التعارض في VS Code يدويًا، وحذف العلامات التحذيرية.",
                     "يحفظ مبرمج (ب) الملف وينفذ: git add . ثم git commit و git push ليعيد المستودع لحالة الاستقرار."
+                ]
+            },
+            // Index 7: Day 4 Generic
+            {
+                title: "تمرين اليوم الرابع: الرفع والاستضافة السحابية",
+                steps: [
+                    "التعرف على الفرق بين الاستضافة المجانية والمدفوعة.",
+                    "الاستعداد لنشر مشروعك البرمجي الأول على الإنترنت.",
+                    "استيعاب خطوات ربط النطاقات DNS وسجلات CNAME."
+                ]
+            },
+            // Index 8: Day 4 Deploy Exercise
+            {
+                title: "تمرين اليوم الرابع: تفعيل GitHub Pages لموقعك",
+                steps: [
+                    "تأكد من وجود ملف index.html في جذر مستودعك المحلي على جهازك.",
+                    "قم بعمل Commit و Push للمستودع على GitHub لضمان مزامنة كودك.",
+                    "اذهب إلى إعدادات المستودع (Settings) ثم اختر قسم Pages.",
+                    "تحت قسم Build and deployment، حدد الفرع main والمجلد /root ثم اضغط Save.",
+                    "انتظر دقيقة ثم قم بزيارة رابط موقعك الحي وتجربته ومشاركته للتأكد من نجاح الرفع."
                 ]
             }
         ];
@@ -1357,8 +1527,10 @@ git commit -m "Resolved Merge Conflict in dashboard"</pre>
                 daySelector.value = "0";
             } else if (currentSlideIndex < 24) {
                 daySelector.value = "14";
-            } else {
+            } else if (currentSlideIndex < 36) {
                 daySelector.value = "24";
+            } else {
+                daySelector.value = "36";
             }
 
             // Custom UI interactions for the diagram slide
